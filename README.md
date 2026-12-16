@@ -1,5 +1,7 @@
 # pagent: the A/B testing MCP server for coding agents
 
+[![pagent MCP server on Glama](https://glama.ai/mcp/servers/aihumin/pagent-mcp/badge)](https://glama.ai/mcp/servers/aihumin/pagent-mcp)
+
 `@pagent/mcp` connects Claude, ChatGPT, Claude Code, Codex, Cursor and any other
 MCP client to [pagent](https://www.pagent.ai), so your agent can run A/B tests
 on your live website. Set it up in one command:
